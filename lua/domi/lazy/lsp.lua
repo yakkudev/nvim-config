@@ -1,5 +1,4 @@
 -- the goddamn lsp config
-
 return {
     "neovim/nvim-lspconfig",
     dependencies = {

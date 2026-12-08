@@ -18,7 +18,7 @@ if not configs.c3_lsp then
 end
 lspconfig.c3_lsp.setup{}
 
-M.ensure_installed = { "lua_ls", "rust_analyzer", "clangd", "c3-lsp", "ols" };
+M.ensure_installed = { "lua_ls", "rust_analyzer", "clangd", "ols", };
 
 M.get_handlers = function(capabilities)
     return {
@@ -31,11 +31,6 @@ M.get_handlers = function(capabilities)
         clangd = function()
             lspconfig.clangd.setup({capabilities = capabilities, })
         end,
-
-        c3_lsp = function()
-            lspconfig.clangd.setup({capabilities = capabilities, })
-        end,
-
     }
 end
 
